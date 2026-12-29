@@ -9,6 +9,8 @@
 
 **简体中文** · [English](./README_EN.md)
 
+### [🚀 点击在线打开](https://justvelkhana.github.io/llm-engine-simulator/)
+
 </div>
 
 ---
